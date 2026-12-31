@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/signature.png">
-  <img width="100%" src="assets/SlytherinMiffy.png" alt="SlytherinMiffy ｜ 夕暮れの初音ミクと、サインの「ff」に隠れたミッフィー">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/breeze.webp">
+  <img width="100%" src="assets/SlytherinMiffy.png" alt="SlytherinMiffy ｜ 夕風に髪をなびかせる初音ミクと、サインの「ff」に隠れたミッフィー">
 </picture>
 
 <picture>
