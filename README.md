@@ -1,4 +1,7 @@
-![SlytherinMiffy ｜ 夕暮れの初音ミクと、サインの「ff」に隠れたミッフィー](assets/SlytherinMiffy.png)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/signature.png">
+  <img width="100%" src="assets/SlytherinMiffy.png" alt="SlytherinMiffy ｜ 夕暮れの初音ミクと、サインの「ff」に隠れたミッフィー">
+</picture>
 
 <picture>
   <source media="(max-width: 760px)" srcset="assets/mobile.svg">
