@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(max-width: 760px)" srcset="assets/mobile.svg">
-  <img width="100%" src="assets/wide.svg" alt="技術スタックはTypeScript、React、Next.js、Tailwind CSS、Python、FastAPI、Firebase、Clerk。公開リポジトリのコード量の割合はTypeScript 61.9%、JavaScript 15.9%、CSS 7.8%、HTML 7.3%、Python 5.7%、PowerShell 1.4%。">
+  <img width="100%" src="assets/wide.svg" alt="技術スタックはTypeScript、React、Next.js、Tailwind CSS、Python、FastAPI、Clerk、JavaScript。公開リポジトリのコード量の割合はPython 48.1%、JavaScript 23.0%、TypeScript 16.7%、CSS 9.6%、HTML 2.0%、PowerShell 0.6%。">
 </picture>
 
 React と TypeScript で Web アプリを制作中。  
